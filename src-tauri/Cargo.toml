@@ -1,0 +1,29 @@
+[package]
+name = "dualaudio"
+version = "0.1.0"
+description = "Duplicate Windows system audio to two simultaneous output devices without virtual drivers"
+authors = ["DualAudio"]
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "dualaudio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+wasapi = "0.21"
+windows = { version = "0.62", features = [
+    "Win32_Foundation",
+    "Win32_Media_Audio",
+    "Win32_Media_Audio_Endpoints",
+    "Win32_System_Com",
+] }
+windows-core = "0.62"
+ringbuf = "0.4"
+rubato = "0.16"
