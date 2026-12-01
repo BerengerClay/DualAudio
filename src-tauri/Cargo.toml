@@ -1,6 +1,6 @@
 [package]
 name = "dualaudio"
-version = "0.1.0"
+version = "1.0.0"
 description = "Duplicate Windows system audio to two simultaneous output devices without virtual drivers"
 authors = ["DualAudio"]
 license = "MIT"
