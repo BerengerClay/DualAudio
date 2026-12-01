@@ -108,8 +108,7 @@ cargo test --manifest-path src-tauri/Cargo.toml
 cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets -- -D warnings
 
 # Compiler le binaire release autonome
-npm run build
-cargo build --release --manifest-path src-tauri/Cargo.toml
+npm run tauri -- build --no-bundle
 ```
 
 Le binaire compilé est généré dans `src-tauri/target/release/dualaudio.exe`.
